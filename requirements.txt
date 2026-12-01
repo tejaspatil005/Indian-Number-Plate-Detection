@@ -1,0 +1,5 @@
+ultralytics
+opencv-python
+paddleocr==2.10.0
+paddlepaddle
+pandas
